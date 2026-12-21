@@ -1,0 +1,86 @@
+*
+{
+  padding: 0;
+  margin:0;
+  box-sizing: border-box;
+  
+}
+
+body{
+background-color:  #206066;
+}
+.Header{
+  text-align: center;
+}
+.Par
+{
+ text-align: center;
+  padding: 20px;
+}
+.Fantasy1
+{
+  padding:20px;
+}
+.Title
+{
+  text-align: center;
+  padding:10px;
+}
+.cost
+{
+  text-align:center;
+}
+img
+{
+  display: block;
+  margin-left: auto;
+ margin-right: auto;
+  width:200px;
+  height: 200px;
+  overflow: hidden;
+  border-radius: 50%;
+}
+.Gen{
+  align-content: center;
+  font-family: cursive;
+}
+.nav{
+  display: flex;
+  padding:50px;
+  
+}
+.Action
+{
+  color:skyblue;
+}
+.Romance1
+{
+  color:white;
+}
+.Mystery1
+{
+  color:deepskyblue;
+}
+.Fantasy1{
+  color:palegoldenrod;
+}
+#Contact
+{
+  padding:30px;
+  color:aliceblue;
+}
+.special
+{
+  color:#e8e823;
+}
+#AboutUs
+{
+ text-align:center;
+  padding:30px;
+}
+.ContactB
+{
+  display:flex;
+  flex-direction: column;
+  gap:20px;
+}

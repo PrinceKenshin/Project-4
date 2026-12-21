@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project 4</title>
+  <link rel="stylesheet" href="Forth.css">
+</head>
+<body>
+  <h1 class="Header">
+    Project 4
+  </h1>
+  <nav class="nav">
+<ul>
+    <li>
+      <a href="#Home">Home</a>
+    </li>
+      
+      <li>
+      <a href="#Categories">Categories</a>
+    </li>
+      <li>
+      <a href="#AboutUs">About Us</a>
+    </li>
+      <li>
+      <a href="#Contact"> Contact</a>
+    </li>
+      <li>
+      <a href="#SearchBar">Search Bar</a>
+    </li>
+      
+    </ul>
+  
+
+
+
+
+      
+    <div class="Logo">
+      <img src="Logo.jpg">
+  
+    </div>
+    
+  </nav>
+  <div class="Intro" >
+    <section id="SearchBar">
+  <input type="search" placeholder="Search your book" >
+    
+    </section>
+    <section id="Home" class="Hero">
+    <h2 class="Header">
+      Discover Your Next Favorite Book!
+    </h2>
+    <p class="Par">
+      The sky tower houses 5 
+      outstanding book that you 
+      can freely read wherever and whenever you want
+      
+    </p>
+  </section>
+  </div>
+  <section id="Categories">
+  <div class="Gen">
+    <label for="Genre">Genre</label>
+    <select id="Genre" name="Genre"
+      onchange="goToGenre(this.value)">
+      <option value="">Select Genre</option>
+      <option value="Fantasy">Fantasy</option>
+      <option value="Romance">Romance</option>
+      <option value="Action">Action</option>
+      <option value="Mystery">Mystery</option>
+    </select>
+  </div>
+<div id="Fantasy1" class="Fantasy1">
+    <h2 class="Header">Fantasy</h2>
+    <h3 class="Title">Tales of sword and magic</h3>
+    <h4 class="cost">1500₱</h4>
+  <h3 class="cost">Author:Myrespite</h3>
+  <label for="Fan">Details</label>
+  <input type="radio" id="Fan">
+    
+  <p class="Par">Born into a life of hardship. Watch how a 
+  young boy rise step by step
+  towards the peak of power.</p>
+  <img src="Fantasy.jpg">
+  </div>
+<hr>
+    <div id="Mystery1" class="Mystery1">
+      <h2 class="Header">Mystery</h2>
+      <h3 class="Title">Mysterios journey</h3>
+      <h4 class="cost">1600₱</h4>
+      <h3 class="cost">Author:Myrespite</h3>
+      <label for="Mys">Details</label>
+      <input type="radio" id="Mys">
+      <p class="Par">At the final years of dynasty
+      rites and music had collapse, wardlords rise
+      the banner of rebelion and local power close borders
+      securing themselves as kings. Hidden within the dark
+      corners of power who controls the tide of times?</p>
+     
+      <img src="Mystery.jpg">
+      
+      
+    </div>
+    <hr>
+    <div id="Romance1" class="Romance1">
+      
+      <h2 class="Header">Romance</h2>
+        <h3 class="Title">Winter Return</h2>
+        <h4 class="cost">2000₱</h4>
+      <h3 class  ="cost">Author:Myrespite</h3>
+      <label for="Rom">Details</label>
+      <input type="radio" id="Rom">
+      <p class="Par">In a small town. An unsolve murder 
+      mystery knock on his door.
+      river bank,two girls,night of snow</p>
+      <img src="Winter.jpg">
+    </div>
+<hr>
+    <div id="Action"class="Action">
+      <h2 class="Header">Action</h2>
+        <h3 class="Title">Ultimate star card master</h2>
+        <h4 class="cost">1800₱</h4>
+      <h3 class="cost">Author:Myrespite</h3>
+      <label for="Act">Details</label>
+      <input type="radio" id="Act">
+      <p class="Par">Everyone in this world awaken their unique 
+      spirit at the age of 18. Acquiring powers to soar through the sky,
+      split mountains and boil the sea. But, humans were not the master of this world.
+      Beyond the great wall of civilazation lay a vast uncharted territory
+      filled with strange creatures and unspeakable power.</p>
+      <img src="Ultimate.jpg">
+    </div>
+  </section>
+  <hr>
+  <div class="special">
+    <h2 class="Header">Special offers!</h2>
+<h3 class="Title">Weekly book sale!
+enjoy 50% Discount of selected books!</h3>
+     <label for="Special">Special!</label>
+    <select id="Special" name="Special">
+      <option value="Fantasy">Fantasy</option>
+      <option value="Romance">Romance</option>
+      <option value="Mystery">Mystery</option>
+    </select>
+  </div>
+
+  <section id="AboutUs">
+
+    <h2 class="Header">About Us</h2>
+    <p>The sky tower bookstore was establish in
+    december of 2026 to suppress the inner demons 
+    within the mind of creator</p>
+  </section>
+  <section id="Contact">
+<div class="ContactB">
+    <h2 class="Header"> Contact Us</h2>
+    <div>
+    <label for="name">Name</label>
+    <input type="text" id="name" placeholder="Enter">
+    </div>
+    <div>
+    <label for="email">Email</label>
+    <input type="email" id="email" placeholder="Enter">
+  </div>
+    <div>
+    <label for="message">Your message</label>
+    <input type="text" id="message" placeholder="Enter">
+    </div>
+    <div>
+    <label for="submit">Submit</label>
+    <input type="submit" id="submit" placeholder="Enter">
+    </div>
+</div>
+  </section>
+
+  <script>
+    function goToGenre(genre)
+    {
+      document.getElementById(genre).scroll 
+      Intoview({behavior:"smooth"});
+    }
+  </script>
+</body>
+</html>
+
